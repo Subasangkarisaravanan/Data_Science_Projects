@@ -1,7 +1,0 @@
-Most common page category: Work (21223 visits).
-Education/learning pages account for 6.0% of page visits.
-Total distinct sessions: 212.
-Median session duration: 1.7 minutes.
-RAM/session correlation cannot currently be interpreted because no contemporaneous RAM samples matched.
-Autoencoder flagged 3 sessions for review.
-Anomaly flags indicate unusual feature patterns and should be reviewed in context.
