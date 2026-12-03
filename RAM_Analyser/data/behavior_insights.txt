@@ -1,5 +1,0 @@
-Peak browsing hour is around 15:00.
-Most visited category is search.
-Learning related browsing is 13.7% of activity.
-0 sessions longer than 1 hour detected.
-1 anomalous browsing sessions detected.
