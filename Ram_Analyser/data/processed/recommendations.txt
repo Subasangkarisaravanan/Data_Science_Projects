@@ -1,0 +1,10 @@
+1. Education/learning browsing: 35.3% of recorded page visits.
+2. Most frequent category: Education.
+3. Peak session start hour: 22:00.
+4. 5 sessions lasted longer than one hour.
+5. Consider short breaks during long browsing sessions.
+6. 33 sessions had more than 10 domain switches.
+7. Mean measured system RAM during matched browsing sessions: 7493 MB.
+8. 4 anomalous sessions flagged by the anomaly model.
+9. 1 sessions met the configured social-media loop criteria.
+10. Interpret category and anomaly outputs as behavioral indicators, not definitive judgments about productivity or wellbeing.

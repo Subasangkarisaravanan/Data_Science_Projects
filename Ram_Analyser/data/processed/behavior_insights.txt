@@ -1,0 +1,7 @@
+Most common page category: Education (1465 visits).
+Education/learning pages account for 35.3% of page visits.
+Total distinct sessions: 214.
+Median session duration: 1.7 minutes.
+Average RAM during matched sessions: 7493 MB.
+Autoencoder flagged 4 sessions for review.
+Anomaly flags indicate unusual feature patterns and should be reviewed in context.
