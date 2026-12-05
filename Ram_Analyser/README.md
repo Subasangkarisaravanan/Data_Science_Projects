@@ -282,7 +282,3 @@ git push
 
 Before pushing, review the staged files and ensure private data, virtual
 environments, caches, credentials, and local-only files are excluded.
-
-## Author
-
-Add your preferred author name and project links here.
